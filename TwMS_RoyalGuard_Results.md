@@ -1,4 +1,4 @@
-﻿# TwMS Royal-Guard Pointer Records update 11/14 v283.7
+﻿# TwMS Royal-Guard Pointer Records update 12/9 v284.3
 
 ```text
 // TwMs v275.7 Royal-Guard
